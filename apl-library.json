@@ -1,0 +1,20 @@
+{
+  "name": "mocksmith",
+  "package": "mocksmith",
+  "version": "1.0.0",
+  "title": "مكتبة mocksmith — مكتبة mocksmith للغة APL للغة APL",
+  "description": "مكتبة mocksmith للغة APL. كلمات عربية للغة APL تلف حزمة mocksmith.",
+  "entry": "mocksmith_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mocksmith"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mocksmith"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mocksmith"
+}
