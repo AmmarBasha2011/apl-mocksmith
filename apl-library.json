@@ -3,7 +3,7 @@
  "package": "mocksmith",
  "version": "1.0.0",
  "title": "مكتبة mocksmith للغة APL",
- "description": "مكتبة mocksmith للغة APL. كلمات عربية للغة APL تلف حزمة mocksmith.",
+ "description": "توليد بيانات وهمية مفحوصة الأنواع بأسماء عربية: الأنواع المنطقية والثنائية.",
  "entry": "mocksmith_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
